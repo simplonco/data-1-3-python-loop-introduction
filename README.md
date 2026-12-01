@@ -71,8 +71,7 @@ N'hésite pas à te documenter en tapant dans google : *range function python*
 
 C'est parti !
 
-Crée une copie du notebook suivant et réalise les missions qui s'y trouvent :[1.3 Python Loop Introduction](https://colab.research.google.com/github/simplonco/data-1-3-python-loop-introduction/blob/main/challenge.ipynb)  
-Une fois réalisé, poste le lien vers votre notebook en commentaire pour validation, sans oublier de le rendre accessible en lecture pour toute personne disposant du lien.
+Crée une copie du notebook suivant et réalise les missions qui s'y trouvent :[1.3 Python Loop Introduction](https://colab.research.google.com/github/simplonco/data-1-3-python-loop-introduction/blob/main/challenge.ipynb)
 
 Tu trouveras aussi tous les exercices du notebook ci-dessous.
 
@@ -152,9 +151,8 @@ Fais une boucle qui n'affiche que les éléments de la liste ci-dessous dont le 
 number = [0, -3, 10, 6, 4, 5, -23, 12, 32, 7]
 ```
 
-### Critères de validation
+### Critères de réussite
 
-* Le fichier en lien est consultable
 * Toutes les questions sont résolues
 
 ---
