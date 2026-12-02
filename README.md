@@ -11,6 +11,12 @@ C'est le moment de commencer à se familiariser avec les _boucles_ en Python. Da
 - ✅ Comprendre le concept de boucle
 - ✅ Être capable de générer un code simple pour effectuer une boucle
 
+## Pré-requis
+
+Avoir validé la ressource suivante :
+
+[Voir la ressource "1.3 Python - Les structures conditionnelles"](https://simplonco.github.io/data-1-3-python-les-structures-conditionnelles/)
+
 ## Les boucles
 
 En programmation, les boucles sont essentielles. Aussi, elles existent pour la plupart des langages de programmation, pas seulement Python.  
